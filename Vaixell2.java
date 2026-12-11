@@ -2,10 +2,10 @@ import java.util.Scanner;
 
 public class Vaixell2 {
     public static void main(String[] args) {
-        Ejercicio1();
+        EjercicioONE();
     }
 
-    public static void Ejercicio1() {
+    public static void EjercicioONE() {
         // Lo mateix que l'exercici anterior pero amb un taulell de 5x5 i amb un segon
         // vaixell de 1x1. El primer vaixell es col·loca aleatoriament en una posició
         // del taulell i el segon vaixell es col·loca aleatoriament en una posició
