@@ -1,13 +1,24 @@
 import java.util.Scanner;
+
 public class Vaixell2 {
     public static void main(String[] args) {
-        Ex1();
+        Ejercicio1();
     }
-    public static void Ex1() {
-        //Lo mateix que l'exercici anterior pero amb un taulell de 5x5 i amb un segon vaixell de 1x1. El primer vaixell es col·loca aleatoriament en una posició del taulell i el segon vaixell es col·loca aleatoriament en una posició diferent del primer vaixell. L'usuari ha d'introduir una posició del taulell (fila i columna) i si no encerta cap dels dos vaixells mostra un missatge de "AIGUA" i torna a demanar una posició. Si encerta un dels dos vaixells mostra un missatge de "TOCAT" i si encerta els dos vaixells mostra un missatge de "GUANYA: TOCAT i ENFONSAT" i acaba el joc i mostra les posicions dels dos vaixells. També mostra la quantitat d'intents que ha fet l'usuari fins a encertar els dos vaixells.
+
+    public static void Ejercicio1() {
+        // Lo mateix que l'exercici anterior pero amb un taulell de 5x5 i amb un segon
+        // vaixell de 1x1. El primer vaixell es col·loca aleatoriament en una posició
+        // del taulell i el segon vaixell es col·loca aleatoriament en una posició
+        // diferent del primer vaixell. L'usuari ha d'introduir una posició del taulell
+        // (fila i columna) i si no encerta cap dels dos vaixells mostra un missatge de
+        // "AIGUA" i torna a demanar una posició. Si encerta un dels dos vaixells mostra
+        // un missatge de "TOCAT" i si encerta els dos vaixells mostra un missatge de
+        // "GUANYA: TOCAT i ENFONSAT" i acaba el joc i mostra les posicions dels dos
+        // vaixells. També mostra la quantitat d'intents que ha fet l'usuari fins a
+        // encertar els dos vaixells.
 
         Scanner scanner = new Scanner(System.in);
-        char[] files = {'A', 'B', 'C', 'D', 'E'};
+        char[] files = { 'A', 'B', 'C', 'D', 'E' };
         int filaVaixell1 = (int) (Math.random() * 5);
         int columnaVaixell1 = (int) (Math.random() * 5);
         int filaVaixell2 = (int) (Math.random() * 5);
@@ -72,17 +83,22 @@ public class Vaixell2 {
         System.out.println("Nombre d'intents: " + intents);
         scanner.close();
     }
+
     public static void Ex2() {
-        //Joc del vaixell.
-       //1. pinta un taulell de 4x4.
-       //2. genera aleatoriament un vaixell de 1x1 i el col·loca en una posició aleatoria del taulell, pero no l'ensenyis.
-       //3. demana a l'usuari que introdueixi una posició del taulell (fila i columna) EX: B1 A4.
-       //4. si no l'encenrta mostra un missatge de "AIGUA" i torna a demanar una posició.
-       //5. si l'encerta mostra un missatge de "GUANYA: TOCAT i ENFONSAT" i acaba el joc i mostra la posició del vaixell.
-       //6. que mostri la quantitat de intents que ha fet l'usuari fins a encertar.
+        // Joc del vaixell.
+        // 1. pinta un taulell de 4x4.
+        // 2. genera aleatoriament un vaixell de 1x1 i el col·loca en una posició
+        // aleatoria del taulell, pero no l'ensenyis.
+        // 3. demana a l'usuari que introdueixi una posició del taulell (fila i columna)
+        // EX: B1 A4.
+        // 4. si no l'encenrta mostra un missatge de "AIGUA" i torna a demanar una
+        // posició.
+        // 5. si l'encerta mostra un missatge de "GUANYA: TOCAT i ENFONSAT" i acaba el
+        // joc i mostra la posició del vaixell.
+        // 6. que mostri la quantitat de intents que ha fet l'usuari fins a encertar.
 
         Scanner scanner = new Scanner(System.in);
-        char[] files = {'A', 'B', 'C', 'D'};
+        char[] files = { 'A', 'B', 'C', 'D' };
         int filaVaixell = (int) (Math.random() * 4);
         int columnaVaixell = (int) (Math.random() * 4);
         int intents = 0;
